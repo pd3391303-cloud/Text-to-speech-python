@@ -1,0 +1,5 @@
+import pyttsx3
+text_speech =  pyttsx3.init()
+ans=input("enter the name: ")
+text_speech.say(ans)
+text_speech.runAndWait()
